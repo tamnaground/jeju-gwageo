@@ -139,6 +139,16 @@
   .stat{background:#F4EEDD;border-radius:12px;padding:10px;font-size:12px;color:#8d8471}
   .stat b{display:block;font-size:17px;color:var(--ink);margin-top:2px}
   .epilogue{font-size:12.5px;color:#8d8471;line-height:1.7;background:#F4EEDD;border-radius:14px;padding:13px 15px;text-align:left;margin-bottom:18px}
+  /* ── 더 알아보기 링크 ── */
+  .more{margin:4px 0 20px;text-align:left}
+  .more h3{font-size:14px;font-weight:900;color:var(--green-d);text-align:center;margin:0 0 10px}
+  .link-card{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:8px;
+    text-decoration:none;color:var(--ink);box-shadow:inset 0 0 0 2px #EDE4CC;transition:transform .1s}
+  .link-card:active{transform:scale(.98)}
+  .link-card .ic{flex:none;width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff}
+  .link-card .tx{flex:1;min-width:0;font-size:12px;color:#8d8471;line-height:1.45}
+  .link-card .tx b{display:block;font-size:14.5px;color:var(--ink)}
+  .link-card .ar{flex:none;color:#b3a98f;font-weight:900}
   footer{margin-top:22px;text-align:center;font-size:10.5px;color:#b3a98f;line-height:1.7}
 </style>
 </head>
@@ -235,6 +245,18 @@
       <div class="bubble" id="resMsg" style="margin-top:14px"></div>
       <div class="stat-grid" id="statGrid"></div>
       <div class="epilogue">🌊 제주어는 유네스코가 2010년 <b>'아주 심각한 소멸위기 언어'(4단계)</b>로 분류한, 지켜야 할 우리의 말입니다. 오늘 익힌 단어 하나가 제주어를 살립니다.</div>
+      <div class="more">
+        <h3>탐라그라운드가 더 궁금하다면?</h3>
+        <a class="link-card" href="https://www.youtube.com/@tamnaground" target="_blank" rel="noopener">
+          <span class="ic" style="background:#E62117">▶</span>
+          <span class="tx"><b>유튜브</b>제주어 영상이 궁금하다면</span><span class="ar">›</span></a>
+        <a class="link-card" href="https://www.instagram.com/tamnaground/" target="_blank" rel="noopener">
+          <span class="ic" style="background:linear-gradient(45deg,#F9A825,#E1306C,#833AB4)">📷</span>
+          <span class="tx"><b>인스타그램</b>활동 사진을 보고 싶다면</span><span class="ar">›</span></a>
+        <a class="link-card" href="https://www.tamnaground.com" target="_blank" rel="noopener">
+          <span class="ic" style="background:var(--green-d)">🏠</span>
+          <span class="tx"><b>홈페이지</b>다양한 활동을 신청하고 싶다면</span><span class="ar">›</span></a>
+      </div>
       <button class="btn" onclick="location.reload()">다시 도전하기</button>
     </div>
   </section>
